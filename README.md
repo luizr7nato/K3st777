@@ -72,7 +72,7 @@ Landing page and internal CRM with leads, a kanban board per product, and role-b
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-111?style=for-the-badge&logo=android&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-111?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git&logoColor=white)
