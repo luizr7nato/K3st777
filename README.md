@@ -1,6 +1,6 @@
 <!-- BANNER -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/K3st777/K3st777/main/banner.png" width="100%" alt="banner"/>
+  <img src="./banner.png" width="100%" alt="Welcome to Kest's GitHub"/>
 </div>
 
 <!-- TITLE -->
@@ -22,7 +22,7 @@
 <!-- PROFILE VIEWS -->
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=K3st777&style=flat-square&color=ffffff&label=PROFILE+VIEWS)](https://github.com/K3st777)
+[![Profile Views](https://komarev.com/ghpvc/?username=luizr7nato&style=flat-square&color=ffffff&label=PROFILE+VIEWS)](https://github.com/luizr7nato)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 Currently learning **Python**, **Java** and **web fundamentals**, building real projects and growing every day as a developer.
 
-<img align="right" width="220px" src="https://github.com/K3st777/K3st777/blob/main/IMG_20260529_225805.jpg"/>
+<img align="right" width="220px" src="./tux.jpg" alt="Tux, the Linux penguin, typing at an old computer"/>
 
 ```
 ◈  Class     →  Full-Stack Apprentice
@@ -47,6 +47,22 @@ Currently learning **Python**, **Java** and **web fundamentals**, building real 
 
 ---
 
+## Projects
+
+### [Enquadra](https://github.com/luizr7nato/enquadra)
+
+Android camera app that coaches your framing. Gemini looks at the scene and suggests a frame, which then follows the scene as you move the camera. Includes live color filters and full-resolution capture.
+
+`Java` `Android` `Camera2` `Gemini API`
+
+### [Racon Steurer](https://github.com/luizr7nato/racon-gustavo)
+
+Landing page and internal CRM with leads, a kanban board per product, and role-based team access. Data is protected with row-level security. **[Live site](https://gustavosteurer.pages.dev/)**
+
+`JavaScript` `HTML` `CSS` `Supabase` `PostgreSQL`
+
+---
+
 ## Technologies
 
 <div align="center">
@@ -54,8 +70,11 @@ Currently learning **Python**, **Java** and **web fundamentals**, building real 
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-111?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css3&logoColor=white)
+![Android](https://img.shields.io/badge/Android-111?style=for-the-badge&logo=android&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111?style=for-the-badge&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VSCode-111?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -69,11 +88,11 @@ Currently learning **Python**, **Java** and **web fundamentals**, building real 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=K3st777&theme=dark&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&background=0d0d0d&border=2a2a2a&stroke=2a2a2a&dates=888888&sideLabels=ffffff" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=luizr7nato&theme=dark&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&background=0d0d0d&border=2a2a2a&stroke=2a2a2a&dates=888888&sideLabels=ffffff" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=K3st777&show_icons=true&theme=dark&title_color=ffffff&icon_color=ffffff&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a&count_private=true"/>
+<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=luizr7nato&show_icons=true&theme=dark&title_color=ffffff&icon_color=ffffff&text_color=cccccc&bg_color=0d0d0d&border_color=2a2a2a&count_private=true" alt="GitHub stats"/>
 
 </div>
 
@@ -83,7 +102,7 @@ Currently learning **Python**, **Java** and **web fundamentals**, building real 
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=K3st777&bg_color=0d0d0d&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=111111&hide_border=false&border_color=2a2a2a&title_color=ffffff)](https://github.com/K3st777)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=luizr7nato&bg_color=0d0d0d&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=111111&hide_border=false&border_color=2a2a2a&title_color=ffffff)](https://github.com/luizr7nato)
 
 </div>
 
