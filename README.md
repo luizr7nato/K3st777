@@ -4,20 +4,6 @@ I'm learning **Python**, **Java** and **web development** by building real proje
 
 <img src="./assets/about.png" width="100%" alt="Class: Full-Stack Apprentice. Origin: Brazil. Build: still allocating points. Status: won't give up. Illustrated with Tux typing at an old computer."/>
 
-## Projects
-
-### [Enquadra](https://github.com/luizr7nato/enquadra)
-
-An Android camera app that coaches your framing. Gemini looks at the scene and suggests a frame, which then follows the scene as you move the camera.
-
-`Java` `Android` `Camera2` `Gemini API`
-
-### [Racon Steurer](https://github.com/luizr7nato/racon-gustavo)
-
-A landing page and internal CRM with leads, a kanban board per product, and role-based team access. [See it live](https://gustavosteurer.pages.dev/).
-
-`JavaScript` `HTML` `CSS` `Supabase` `PostgreSQL`
-
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=white)
