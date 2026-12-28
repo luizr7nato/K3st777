@@ -1,8 +1,8 @@
-<img src="./assets/banner.png" width="100%" alt="luizr7nato. Student, future full-stack developer"/>
+<img src="./assets/header-luizr7nato.png" width="100%" alt="luizr7nato. Student, future full-stack developer"/>
 
 I'm learning **Python**, **Java** and **web development** by building real projects.
 
-<img src="./assets/about.png" width="100%" alt="Class: Full-Stack Apprentice. Origin: Brazil. Build: still allocating points. Status: won't give up. Illustrated with Tux typing at an old computer."/>
+<img src="./assets/card-luizr7nato.png" width="100%" alt="Class: Full-Stack Apprentice. Origin: Brazil. Build: still allocating points. Status: won't give up. Illustrated with Tux typing at an old computer."/>
 
 ## Technologies
 
