@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" width="100%" alt="Kest. Student, future full-stack developer"/>
+<img src="./assets/banner.png" width="100%" alt="luizr7nato. Student, future full-stack developer"/>
 
 I'm learning **Python**, **Java** and **web development** by building real projects.
 
